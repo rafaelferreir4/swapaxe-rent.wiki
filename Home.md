@@ -1,5 +1,5 @@
 # Welcome to SwapAxe
-Welcome to the SwapAxe development documentation hub. This is the central source of information for all things related to the design, architecture, and ongoing development of SwapAxe.
+Welcome to the SwapAxe documentation hub. This is the central source of information for all things related to the design, architecture, processes and ongoing development of SwapAxe.
 
 ## Navigation
 Have clear links to these sections on the homepage. These can also be prominent in your wiki's sidebar navigation.
